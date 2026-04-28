@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Register - Burger Master</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- IZQUIERDA -->
+  <div class="left">
+
+    <div class="content">
+
+      <div class="logo">
+        <img src="../images/burger_master.png" alt="Burger Master">
+      </div>
+
+      <h2 class="title">
+        ¡HOLA! BIENVENIDO A BURGER MASTER,
+        REGÍSTRATE PARA QUE PARTICIPES VOTANDO
+        POR TU HAMBURGUESA FAVORITA!
+      </h2>
+
+      <p class="subtitle">
+        Puedes votar por todas las hamburguesas, con estrellas y dale una puntuación de 5 o 1 estrella.
+      </p>
+
+      <form id="registerForm">
+
+        <!-- 🔥 AQUÍ VA EL GRID -->
+        <div class="grid">
+
+          <div class="field">
+            <label>Nombre</label>
+            <input type="text" id="nombre" placeholder="SANTIAGO DE JESUS" required>
+          </div>
+
+          <div class="field">
+            <label>Primer Apellido</label>
+            <input type="text" id="apellido" placeholder="ZURITA ARDILA" required>
+          </div>
+
+        </div>
+
+        <!-- EMAIL -->
+        <div class="field">
+          <label>Correo Electrónico</label>
+          <input type="email" id="email" placeholder="sazuar81@gmail.com" required>
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="field">
+          <label>Contraseña</label>
+          <input type="password" id="password" placeholder="••••••••••••" required>
+        </div>
+
+        <p class="hint">
+          Por favor crea una contraseña de min. 8 caracteres.
+        </p>
+
+        <!-- BOTÓN -->
+        <button type="submit" class="btn-primary">
+          CREAR CUENTA
+        </button>
+
+        <!-- CHECKBOX -->
+        <div class="terms">
+          <input type="checkbox" checked>
+          <span>ACEPTAR TERMINOS Y CONDICIONES</span>
+        </div>
+
+        <p class="create">
+        ¿Ya tienes cuenta?
+        <a href="/login.html">Iniciar sesión</a>
+        </p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- DERECHA -->
+  <div class="right-register"></div>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

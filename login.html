@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Burger Master</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- IZQUIERDA -->
+  <div class="left">
+
+    <div class="content">
+
+      <div class="logo">
+        <img src="../images/burger_master.png" alt="Burger Master">
+      </div>
+
+      <h2 class="title">
+        ¡HOLA! GRACIAS POR VOLVER A BURGER MASTER
+      </h2>
+
+      <p class="subtitle">
+        Por favor inicia sesión con sus credenciales correctas.
+      </p>
+
+      <form id="loginForm">
+
+        <div class="field">
+          <label>Correo Electrónico</label>
+          <input type="email" id="email" placeholder="Sazuar81@example.com" required>
+        </div>
+
+        <div class="field">
+          <label>Contraseña</label>
+          <input type="password" id="password" placeholder="••••••••••••" required>
+        </div>
+
+        <button type="submit" class="btn-primary">
+          INICIAR SESIÓN
+        </button>
+
+        <div class="extra">
+          <input type="checkbox" id="remember" checked>
+          <label for="remember">Recordar cuenta</label>
+        </div>
+
+        <p class="create">
+          ¿No tienes cuenta?
+          <a href="/register.html">Crear cuenta</a>
+        </p>
+
+      </form>
+
+    </div>
+
+  </div>
+
+  <!-- DERECHA -->
+  <div class="right-login"></div>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

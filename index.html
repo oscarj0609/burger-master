@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Burger Master</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <nav class="nav-left">
+    <a href="#">HOME</a>
+    <a href="#">BURGER DETAIL</a>
+    <a href="#">VOTE</a>
+    <a href="#">RANKING</a>
+  </nav>
+
+  <div class="nav-right" id="userMenu">
+    <button class="login-btn">Iniciar sesión</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="images/burger_master.png" class="hero-logo">
+  <button class="hero-btn">VOTA POR TU ELECCIÓN</button>
+</section>
+
+<!--  SLIDER HACÍA HAMBURGUESAS PARTICIPANTES-->
+<section class="burgers-list">
+
+  <div class="slider" id="slider">
+
+    <!-- ITEM -->
+    <div class="slide">
+      <div class="slide-content">
+
+        <div class="text">
+          <h2>La Heredera</h2>
+          <p>
+            Una hamburguesa que honra su legado y eleva cada detalle...
+          </p>
+
+          <a href="https://www.google.com/maps?q=10.4154,-75.5313" target="_blank">
+            <div class="map">
+              <iframe src="https://www.google.com/maps?q=10.4154,-75.5313&z=15&output=embed"></iframe>
+            </div>
+          </a>
+        </div>
+
+        <div class="image">
+          <img src="images/la-heredera.png">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ITEM -->
+    <div class="slide">
+      <div class="slide-content">
+
+        <div class="text">
+          <h2>Déjà Blue</h2>
+          <p>
+            Jugoso blend de carne americana con cortes certified angus...
+          </p>
+
+          <a href="https://www.google.com/maps?q=10.4132,-75.5399" target="_blank">
+            <div class="map">
+              <iframe src="https://www.google.com/maps?q=10.4132,-75.5399&z=15&output=embed"></iframe>
+            </div>
+          </a>
+        </div>
+
+        <div class="image">
+          <img src="images/deja-blue.png">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ITEM -->
+    <div class="slide">
+      <div class="slide-content">
+
+        <div class="text">
+          <h2>Mística</h2>
+          <p>
+            Delicioso pan brioche con carne angus y mermelada de chorizo...
+          </p>
+
+          <a href="https://www.google.com/maps?q=10.3994,-75.4622" target="_blank">
+            <div class="map">
+              <iframe src="https://www.google.com/maps?q=10.3994,-75.4622&z=15&output=embed"></iframe>
+            </div>
+          </a>
+        </div>
+
+        <div class="image">
+          <img src="images/mistica.png">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ITEM -->
+    <div class="slide">
+      <div class="slide-content">
+
+        <div class="text">
+          <h2>La Vagabunda</h2>
+          <p>
+            Pan sabanero, carne brangus y mezcla brutal de sabores...
+          </p>
+
+          <a href="https://www.google.com/maps?q=10.4200,-75.4800" target="_blank">
+            <div class="map">
+              <iframe src="https://www.google.com/maps?q=10.4200,-75.4800&z=15&output=embed"></iframe>
+            </div>
+          </a>
+        </div>
+
+        <div class="image">
+          <img src="images/la-vagabunda.png">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ITEM -->
+    <div class="slide">
+      <div class="slide-content">
+
+        <div class="text">
+          <h2>La Mestiza</h2>
+          <p>
+            Fusión Colombia-México con sabores intensos...
+          </p>
+
+          <a href="https://www.google.com/maps?q=10.3910,-75.4794" target="_blank">
+            <div class="map">
+              <iframe src="https://www.google.com/maps?q=10.3910,-75.4794&z=15&output=embed"></iframe>
+            </div>
+          </a>
+        </div>
+
+        <div class="image">
+          <img src="images/la-mestiza.png">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ITEM -->
+    <div class="slide">
+      <div class="slide-content">
+
+        <div class="text">
+          <h2>Orión</h2>
+          <p>
+            Inspirada en la constelación, sabores intensos y ahumados...
+          </p>
+
+          <a href="https://www.google.com/maps?q=10.4000,-75.5000" target="_blank">
+            <div class="map">
+              <iframe src="https://www.google.com/maps?q=10.4000,-75.5000&z=15&output=embed"></iframe>
+            </div>
+          </a>
+        </div>
+
+        <div class="image">
+          <img src="images/orion.png">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ITEM -->
+    <div class="slide">
+      <div class="slide-content">
+
+        <div class="text">
+          <h2>Origenmaster</h2>
+          <p>
+            Burger esencial con identidad fuerte y sabor profundo...
+          </p>
+
+          <a href="https://www.google.com/maps?q=10.4100,-75.4900" target="_blank">
+            <div class="map">
+              <iframe src="https://www.google.com/maps?q=10.4100,-75.4900&z=15&output=embed"></iframe>
+            </div>
+          </a>
+        </div>
+
+        <div class="image">
+          <img src="images/Origenmaster.png">
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ITEM -->
+    <div class="slide">
+      <div class="slide-content">
+
+        <div class="text">
+          <h2>La Troca</h2>
+          <p>
+            Sabores mexicanos con carne smash y guacamole fresco...
+          </p>
+
+          <a href="https://www.google.com/maps?q=10.4200,-75.4800" target="_blank">
+            <div class="map">
+              <iframe src="https://www.google.com/maps?q=10.4200,-75.4800&z=15&output=embed"></iframe>
+            </div>
+          </a>
+        </div>
+
+        <div class="image">
+          <img src="images/la-troca.png">
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SECCIÓN VOTACIÓN -->
+<section class="vote-section">
+
+  <div class="vote-grid">
+
+    <!-- 1 -->
+    <div class="vote-card" data-id="1">
+      <h3>Déjà Blue</h3>
+      <img src="/images/deja-blue.png">
+      <div class="stars" data-rating="0">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+      <button class="btn-vote" onclick="votar(1)">VOTAR</button>
+    </div>
+
+    <!-- 2 -->
+    <div class="vote-card" data-id="2">
+      <h3>La Heredera</h3>
+      <img src="/images/la-heredera.png">
+      <div class="stars" data-rating="0">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+      <button class="btn-vote" onclick="votar(2)">VOTAR</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="vote-card" data-id="3">
+      <h3>Mística</h3>
+      <img src="/images/mistica.png">
+      <div class="stars" data-rating="0">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+      <button class="btn-vote" onclick="votar(3)">VOTAR</button>
+    </div>
+
+    <!-- 4 -->
+    <div class="vote-card" data-id="4">
+      <h3>La Vagabunda</h3>
+      <img src="/images/la-vagabunda.png">
+      <div class="stars" data-rating="0">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+      <button class="btn-vote" onclick="votar(4)">VOTAR</button>
+    </div>
+
+    <!-- 5 -->
+    <div class="vote-card" data-id="5">
+      <h3>La Mestiza</h3>
+      <img src="/images/la-mestiza.png">
+      <div class="stars" data-rating="0">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+      <button class="btn-vote" onclick="votar(5)">VOTAR</button>
+    </div>
+
+    <!-- 6 -->
+    <div class="vote-card" data-id="6">
+      <h3>Orión</h3>
+      <img src="/images/orion.png">
+      <div class="stars" data-rating="0">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+      <button class="btn-vote" onclick="votar(6)">VOTAR</button>
+    </div>
+
+    <!-- 7 -->
+    <div class="vote-card" data-id="7">
+      <h3>Origenmaster</h3>
+      <img src="/images/Origenmaster.png">
+      <div class="stars" data-rating="0">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+      <button class="btn-vote" onclick="votar(7)">VOTAR</button>
+    </div>
+
+    <!-- 8 -->
+    <div class="vote-card" data-id="8">
+      <h3>La Troca</h3>
+      <img src="/images/la-troca.png">
+      <div class="stars" data-rating="0">
+        <span class="star" data-value="1">★</span>
+        <span class="star" data-value="2">★</span>
+        <span class="star" data-value="3">★</span>
+        <span class="star" data-value="4">★</span>
+        <span class="star" data-value="5">★</span>
+      </div>
+      <button class="btn-vote" onclick="votar(8)">VOTAR</button>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="ranking-section">
+
+  <h2 class="ranking-title">TOP BURGERS RANKING</h2>
+
+  <div id="ranking-container" class="ranking-container"></div>
+
+</section>
+
+<!-- MAPA -->
+<section class="map-section">
+  <h2 class="map-title">UBICACIONES</h2>
+  <div class="map-container">
+    <iframe
+    src="https://www.google.com/maps/d/u/0/embed?mid=1LkcllHDUqwmZTR_-yBiYrVC1ybh0SOo&ehbc=2E312F"
+    width="100%"
+    height="500"
+    style="border:0; border-radius:20px;"
+    loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<!-- Leaflet -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
